@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "A/XI4MD+oBo=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\lagos\\source\\repos\\ApiLibros\\ApiLibros\\ApiLibros.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\lagos\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.3\\microsoft.aspnetcore.openapi.10.0.3.nupkg.sha512",
+    "C:\\Users\\lagos\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
